@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form-Self-Study</title>
+    <style>
+        * {}
+
+        body {
+            border: 1px solid grey;
+            width: 420px;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        header {
+            color: aqua;
+            font-size: 24px;
+        }
+
+        .containers {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            margin-bottom: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h3>Register FORM</h3>
+    </header>
+
+    <div class="containers">
+        <form action="#">
+            <label for="first">First Name:</label>
+            <input type="text" id="first" placeholder="Enter your fist name...">
+            <br>
+            <label for="last">Last Name:</label>
+            <input type="text" id="second" placeholder="Enter your last name...">
+            <br>
+            <label for="age">Select Your Age ::</label>
+            <select name="age" id="age">
+                <option value="18">18</option>
+                <option value="19">19</option>
+                <option value="20">20</option>
+                <option value="21">21</option>
+                <option value="22">22</option>
+                <option value="23">23</option>
+                <option value="24">24</option>
+                <option value="25">25</option>
+                <option value="26">26</option>
+                <option value="27">27</option>
+            </select>
+            <br>
+            <label for="email">Email</label>
+            <input type="email" name="" id="email">
+            <br>
+            <label for="pw">Password</label>
+            <input type="password" id="pw">
+            <br>
+            <h5>any suggestion</h5>
+            <textarea name="" id="text" placeholder="Text Here..."></textarea>
+        </form>
+    </div>
+</body>
+
+</html>
